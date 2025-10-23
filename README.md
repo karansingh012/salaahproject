@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Salaah Landing Page
 
 A modern, professional ReactJS landing page for Salaah community built with Vite and Tailwind CSS.
@@ -228,3 +229,7 @@ For questions or issues, please contact: contact@salaah.org
 ---
 
 Made with ❤️ for the Salaah Community
+=======
+# salaahproject
+A modern, responsive, and professional landing page for Salaah built with ReactJS, featuring contemporary design and clean UI.
+>>>>>>> 69c3bf9f583e304662949fe23385e769908a8a91
